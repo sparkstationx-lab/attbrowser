@@ -1,0 +1,5 @@
+{
+  "name": "attbrowser",
+  "description": "Browser automation workflow runner and cross-frame selector engine migrated from Python Playwright to Node.js.",
+  "requestFramePermissions": []
+}
